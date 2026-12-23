@@ -1,0 +1,27 @@
+{
+  "id": "local.desktop.pet.companion",
+  "version": "3.8",
+  "minOS": "13.0",
+  "bytes": 13751674,
+  "sha256": "c843e0de275f44c64985933110f2f04c7064a398f2b60768b27ea5c8dcf40b4b",
+  "zip": "downloads/xiaohei-3.8-mac-c843e0de275f.zip",
+  "checksum": "downloads/xiaohei-3.8-mac-c843e0de275f.zip.sha256",
+  "guide": "downloads/xiaohei-3.8-guide-c843e0de275f.pdf",
+  "indexSha256": "5a0e6851ffc9da3a88f97e83385ea20a6487289b3289b5e1e7a320604332a181",
+  "publicUrl": "https://xiaohei.skyelab.online/",
+  "notes": [
+    "Mac 和 Windows 的聊天框都搬到了小黑身边。平时只留最近一问一答，点时钟回看，长消息可以展开。",
+    "点麦克风把话转成草稿，改好再发。Mac 使用设备端普通话识别，Windows 调用系统在线语音键入。",
+    "直接说「添加待办：周五交周报」或「打个滚，然后定个 25 分钟的休息任务」。桌宠在本机执行这些指令，无需模型密钥。",
+    "右键菜单更精简，大小、活泼程度和鼠标穿透收进了设置。Mac 的聊天密钥只在本次运行中有效，重新启动后需要再填。"
+  ],
+  "windows": {
+    "version": "3.8",
+    "build": 4,
+    "bytes": 8863265,
+    "sha256": "a1da6c839bccaa49c75eae8a2c41973ae56af631269e4b6484ad6c5b7d6ef18e",
+    "zip": "downloads/xiaohei-3.8-windows-a1da6c839bcc.zip",
+    "checksum": "downloads/xiaohei-3.8-windows-a1da6c839bcc.zip.sha256",
+    "channel": "preview"
+  }
+}
