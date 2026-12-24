@@ -1,27 +1,27 @@
 {
   "id": "local.desktop.pet.companion",
-  "version": "3.8",
+  "version": "3.9",
   "minOS": "13.0",
-  "bytes": 13751674,
-  "sha256": "c843e0de275f44c64985933110f2f04c7064a398f2b60768b27ea5c8dcf40b4b",
-  "zip": "downloads/xiaohei-3.8-mac-c843e0de275f.zip",
-  "checksum": "downloads/xiaohei-3.8-mac-c843e0de275f.zip.sha256",
-  "guide": "downloads/xiaohei-3.8-guide-c843e0de275f.pdf",
-  "indexSha256": "5a0e6851ffc9da3a88f97e83385ea20a6487289b3289b5e1e7a320604332a181",
+  "bytes": 13922384,
+  "sha256": "d8a7fe530301dee9c0cab020b79b11e6880cd6fe5adcc4a80b91542fbafb236b",
+  "zip": "downloads/xiaohei-3.9-mac-d8a7fe530301.zip",
+  "checksum": "downloads/xiaohei-3.9-mac-d8a7fe530301.zip.sha256",
+  "guide": "downloads/xiaohei-3.9-guide-d8a7fe530301.pdf",
+  "indexSha256": "e7287cfb8112efa9c372df746af7cd98e15cd14884dfd502b7b99b8881d4112f",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
-    "Mac 和 Windows 的聊天框都搬到了小黑身边。平时只留最近一问一答，点时钟回看，长消息可以展开。",
-    "点麦克风把话转成草稿，改好再发。Mac 使用设备端普通话识别，Windows 调用系统在线语音键入。",
-    "直接说「添加待办：周五交周报」或「打个滚，然后定个 25 分钟的休息任务」。桌宠在本机执行这些指令，无需模型密钥。",
-    "右键菜单更精简，大小、活泼程度和鼠标穿透收进了设置。Mac 的聊天密钥只在本次运行中有效，重新启动后需要再填。"
+    "小黑每天自动检查一次新版。你可以在设置里关闭自动检查，或随时手动检查。",
+    "发现新版时，先看看更新内容，再选择「更新并重启」或稍后再说。",
+    "安装前会核对更新签名和安装包。已保存的便签、聊天记录和设置留在本机。",
+    "从 3.8 或更早的版本升级，请先手动安装这一次。以后的新版可以在桌宠内更新。"
   ],
   "windows": {
-    "version": "3.8",
-    "build": 4,
-    "bytes": 8863265,
-    "sha256": "a1da6c839bccaa49c75eae8a2c41973ae56af631269e4b6484ad6c5b7d6ef18e",
-    "zip": "downloads/xiaohei-3.8-windows-a1da6c839bcc.zip",
-    "checksum": "downloads/xiaohei-3.8-windows-a1da6c839bcc.zip.sha256",
+    "version": "3.9",
+    "build": 5,
+    "bytes": 8874685,
+    "sha256": "3ef893fa2e087705b1055d6988176eb18e299fc13e88e4dc2331b9e73f713f49",
+    "zip": "downloads/xiaohei-3.9-windows-3ef893fa2e08.zip",
+    "checksum": "downloads/xiaohei-3.9-windows-3ef893fa2e08.zip.sha256",
     "channel": "preview"
   }
 }

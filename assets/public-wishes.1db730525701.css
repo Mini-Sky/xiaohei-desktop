@@ -1,0 +1,129 @@
+#wishes {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #e6efd4;
+}
+#wishes .wish-summer, #wishes::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+#wishes .wish-summer {
+  z-index: -2;
+  object-fit: cover;
+  object-position: 90% 69%;
+}
+#wishes::before {
+  content: "";
+  background: linear-gradient(100deg, #fafced 4%, #edf6dff5 43%, #e4f4d695 69%, #d9f0ce22);
+}
+#wishes .wrap {
+  display: grid;
+  grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+  gap: 4%;
+  align-items: center;
+  padding-block: clamp(40px, 5vw, 72px);
+}
+#wishes h2 svg {
+  margin-left: 8px;
+  width: 1em;
+  height: 1em;
+  color: var(--pine);
+}
+#wishes .wish-copy { width: 100%; max-width: 540px }
+#wishes .wish-intro { margin-top: 10px; font-size: 17px; line-height: 1.65; text-wrap: balance }
+#wishes .wish-paper {
+  margin-top: 20px;
+  padding: 20px 22px;
+  min-height: 230px;
+  background: var(--paper);
+  border: 1px solid #18463026;
+  border-radius: 22px;
+  box-shadow: 0 9px 24px #354e2712, 0 2px 4px #354e2709;
+}
+#wishes .wish-head, #wishes .wish-actions, #wishes .wish-head label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+#wishes .wish-head label {
+  font-size: 16px;
+  font-weight: 650;
+  color: var(--pine);
+}
+#wishes .wish-head svg { width: 20px; height: 20px; color: #db932d; transform: rotate(-15deg) }
+#wish-count { font-size: 13px; font-variant-numeric: tabular-nums; color: var(--muted) }
+#wishes input, #wishes textarea {
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  border: 0;
+}
+#wishes input::placeholder, #wishes textarea::placeholder { color: #6c786d; opacity: 1 }
+#wishes textarea {
+  display: block;
+  resize: vertical;
+  width: 100%;
+  min-height: 90px;
+  margin: 10px 0 18px;
+  padding: 0;
+  border-radius: 0;
+  line-height: 30px;
+  background: repeating-linear-gradient(transparent 0 29px, #244d3b26 29px 30px);
+}
+#wishes input {
+  width: 50%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  background: #f0f3e9;
+}
+#wishes .btn { min-height: 46px; padding-inline: 21px; font-size: 16px; white-space: nowrap }
+#wishes .btn svg { width: 1em; height: 1em }
+#wishes button:disabled { cursor: wait; opacity: .75; transform: none }
+#wish-note, #wish-status:not(:empty) { margin-top: 13px; font-size: 14px; line-height: 1.65; color: #3e5747 }
+#wish-note svg { width: 16px; height: 16px; vertical-align: -.18em; margin-right: 5px }
+#wish-note span { display: inline-block }
+#wish-status:not(:empty) { color: #97381e }
+#wishes .wish-receipt:not([hidden]) {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 10px;
+}
+#wishes .wish-receipt > svg {
+  padding: 8px;
+  width: 48px;
+  height: 48px;
+  transform: rotate(13deg);
+  border-radius: 50%;
+  background: #ffefc7;
+  color: #bb741b;
+}
+#wishes .wish-receipt h3 { font-size: 22px; color: var(--pine) }
+#wishes .wish-receipt p { font-size: 15px; color: var(--muted) }
+#wishes .wish-receipt button { margin-top: 6px }
+#wishes .wish-scene {
+  position: relative;
+  width: min(100%, 480px);
+  justify-self: center;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 4px #243d281f);
+}
+#wishes .wish-scene svg { display: block; width: 100%; height: auto; stroke: none }
+#wishes .wish-scene img { position: absolute; width: 45%; bottom: 3%; left: 27.5% }
+@media (max-width: 740px) {
+  #wishes::before { background: linear-gradient(#fafced 3%, #edf6dff0 60%, #d9f0ce47) }
+  #wishes .wrap { grid-template-columns: minmax(0,1fr); justify-items: center; gap: 0; text-align: center; padding-block: 36px 10px }
+  #wishes .wish-intro { font-size: 15px }
+  #wishes .wish-paper { padding: 18px 16px; margin-top: 16px; min-height: 220px }
+  #wishes .btn { font-size: 15px; padding-inline: 16px }
+  #wish-note, #wish-status:not(:empty) { font-size: 13px; text-wrap: balance }
+  #wishes .wish-scene { width: min(86%, 280px); margin-top: 10px }
+}
