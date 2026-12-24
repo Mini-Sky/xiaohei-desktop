@@ -1,27 +1,27 @@
 {
   "id": "local.desktop.pet.companion",
-  "version": "3.9",
+  "version": "3.10",
   "minOS": "13.0",
-  "bytes": 13922384,
-  "sha256": "d8a7fe530301dee9c0cab020b79b11e6880cd6fe5adcc4a80b91542fbafb236b",
-  "zip": "downloads/xiaohei-3.9-mac-d8a7fe530301.zip",
-  "checksum": "downloads/xiaohei-3.9-mac-d8a7fe530301.zip.sha256",
-  "guide": "downloads/xiaohei-3.9-guide-d8a7fe530301.pdf",
-  "indexSha256": "e7287cfb8112efa9c372df746af7cd98e15cd14884dfd502b7b99b8881d4112f",
+  "bytes": 14936575,
+  "sha256": "e8e82c8cb0ba4adf6d65f9bd4f85395c5b54b3c53d0b6d4b1d97d8ee84ac67db",
+  "zip": "downloads/xiaohei-3.10-mac-e8e82c8cb0ba.zip",
+  "checksum": "downloads/xiaohei-3.10-mac-e8e82c8cb0ba.zip.sha256",
+  "guide": "downloads/xiaohei-3.10-guide-e8e82c8cb0ba.pdf",
+  "indexSha256": "1bd14fe6f87ffbe9c0232dab5012c78996ed8766e3f2069482c4331a9da50e35",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
-    "小黑每天自动检查一次新版。你可以在设置里关闭自动检查，或随时手动检查。",
-    "发现新版时，先看看更新内容，再选择「更新并重启」或稍后再说。",
-    "安装前会核对更新签名和安装包。已保存的便签、聊天记录和设置留在本机。",
-    "从 3.8 或更早的版本升级，请先手动安装这一次。以后的新版可以在桌宠内更新。"
+    "右键小黑选「嘿咻小屋」。Mac 和 Windows 都能创建小屋，用 6 位暗号邀请同伴。房主同意后进屋，最多 8 人。",
+    "默认用「公网」，不同网络也能聊天。服务器仅临时转发加密消息。同一网络下也可都选「局域网」直连。",
+    "大家默认都叫「小嘿咻」，点头像改名，12 种表情随你挑。还能发小黑表情、一起专注，或在本机体验双人小屋。",
+    "双击小黑直接聊天，输入时他会留在原地。悬停展开便签，移开 5 秒后收起，钉住后常驻。Windows 版用上了资源圆体，菜单和面板也更圆润了。"
   ],
   "windows": {
-    "version": "3.9",
-    "build": 5,
-    "bytes": 8874685,
-    "sha256": "3ef893fa2e087705b1055d6988176eb18e299fc13e88e4dc2331b9e73f713f49",
-    "zip": "downloads/xiaohei-3.9-windows-3ef893fa2e08.zip",
-    "checksum": "downloads/xiaohei-3.9-windows-3ef893fa2e08.zip.sha256",
+    "version": "3.10",
+    "build": 9,
+    "bytes": 16929792,
+    "sha256": "5f57488ea318b9c7897f9d78e6c613967ee0370650a6cc8a1481084484412944",
+    "zip": "downloads/xiaohei-3.10-windows-5f57488ea318.zip",
+    "checksum": "downloads/xiaohei-3.10-windows-5f57488ea318.zip.sha256",
     "channel": "preview"
   }
 }
