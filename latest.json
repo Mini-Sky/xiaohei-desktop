@@ -1,27 +1,30 @@
 {
   "id": "local.desktop.pet.companion",
-  "version": "3.10",
+  "version": "3.11",
   "minOS": "13.0",
-  "bytes": 14936575,
-  "sha256": "e8e82c8cb0ba4adf6d65f9bd4f85395c5b54b3c53d0b6d4b1d97d8ee84ac67db",
-  "zip": "downloads/xiaohei-3.10-mac-e8e82c8cb0ba.zip",
-  "checksum": "downloads/xiaohei-3.10-mac-e8e82c8cb0ba.zip.sha256",
-  "guide": "downloads/xiaohei-3.10-guide-e8e82c8cb0ba.pdf",
-  "indexSha256": "1bd14fe6f87ffbe9c0232dab5012c78996ed8766e3f2069482c4331a9da50e35",
+  "bytes": 14973599,
+  "sha256": "627ceb00b3cc635338298bf57b4d2a896958200b2771ababce94df13af1959a8",
+  "zip": "downloads/xiaohei-3.11-mac-627ceb00b3cc.zip",
+  "checksum": "downloads/xiaohei-3.11-mac-627ceb00b3cc.zip.sha256",
+  "guide": "downloads/xiaohei-3.11-guide-627ceb00b3cc.pdf",
+  "indexSha256": "57cc89a2565e262e2d9c90d0a25409dc453febf222c6ae6e4582dce439a80633",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
-    "右键小黑选「嘿咻小屋」。Mac 和 Windows 都能创建小屋，用 6 位暗号邀请同伴。房主同意后进屋，最多 8 人。",
-    "默认用「公网」，不同网络也能聊天。服务器仅临时转发加密消息。同一网络下也可都选「局域网」直连。",
-    "大家默认都叫「小嘿咻」，点头像改名，12 种表情随你挑。还能发小黑表情、一起专注，或在本机体验双人小屋。",
-    "双击小黑直接聊天，输入时他会留在原地。悬停展开便签，移开 5 秒后收起，钉住后常驻。Windows 版用上了资源圆体，菜单和面板也更圆润了。"
+    "点聊天框旁的笑脸，翻页挑选动作。蹦床弹跳、结伴小跑、追逗猫棒都能发给同伴。原来的 6 个表情还在老位置。",
+    "Mac 和 Windows 升级一次，就能在公网小屋里自动接收后续发布的新表情。局域网和本机体验也能用内置的 17 个动作和已缓存的表情。",
+    "还在用 3.10 的同伴照常进屋。原有表情仍会动，收到新增表情时会看到动作名称。"
   ],
   "windows": {
-    "version": "3.10",
-    "build": 9,
-    "bytes": 16929792,
-    "sha256": "5f57488ea318b9c7897f9d78e6c613967ee0370650a6cc8a1481084484412944",
-    "zip": "downloads/xiaohei-3.10-windows-5f57488ea318.zip",
-    "checksum": "downloads/xiaohei-3.10-windows-5f57488ea318.zip.sha256",
+    "version": "3.11",
+    "build": 10,
+    "bytes": 16935323,
+    "sha256": "2f1227595c68490f37a597e367953281f227f91fc8022b076521b21f9cd130be",
+    "zip": "downloads/xiaohei-3.11-windows-2f1227595c68.zip",
+    "checksum": "downloads/xiaohei-3.11-windows-2f1227595c68.zip.sha256",
     "channel": "preview"
+  },
+  "stickers": {
+    "revision": 1,
+    "items": []
   }
 }
