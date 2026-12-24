@@ -1,26 +1,25 @@
 {
   "id": "local.desktop.pet.companion",
-  "version": "3.11",
+  "version": "3.11.1",
   "minOS": "13.0",
-  "bytes": 14973599,
-  "sha256": "627ceb00b3cc635338298bf57b4d2a896958200b2771ababce94df13af1959a8",
-  "zip": "downloads/xiaohei-3.11-mac-627ceb00b3cc.zip",
-  "checksum": "downloads/xiaohei-3.11-mac-627ceb00b3cc.zip.sha256",
-  "guide": "downloads/xiaohei-3.11-guide-627ceb00b3cc.pdf",
-  "indexSha256": "57cc89a2565e262e2d9c90d0a25409dc453febf222c6ae6e4582dce439a80633",
+  "bytes": 14972960,
+  "sha256": "e3a8e2826b4e7be8ef74f0550e54a8bce9c2cedbdcdcc912b92a341c7465f05f",
+  "zip": "downloads/xiaohei-3.11.1-mac-e3a8e2826b4e.zip",
+  "checksum": "downloads/xiaohei-3.11.1-mac-e3a8e2826b4e.zip.sha256",
+  "guide": "downloads/xiaohei-3.11.1-guide-e3a8e2826b4e.pdf",
+  "indexSha256": "9cbdbefdb3997d36900ed6d77b3e332b7497411f791f2a6231fec2ebbe41476d",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
-    "点聊天框旁的笑脸，翻页挑选动作。蹦床弹跳、结伴小跑、追逗猫棒都能发给同伴。原来的 6 个表情还在老位置。",
-    "Mac 和 Windows 升级一次，就能在公网小屋里自动接收后续发布的新表情。局域网和本机体验也能用内置的 17 个动作和已缓存的表情。",
-    "还在用 3.10 的同伴照常进屋。原有表情仍会动，收到新增表情时会看到动作名称。"
+    "聊天和回看里的小黑表情会循环播放，发出去和收到的动图都能直接看，无需退出小屋再进来。",
+    "使用 3.11 的同伴可在设置中检查更新，保存草稿、退出小屋后点「更新并重启」。以后新增表情仍可自动接收。"
   ],
   "windows": {
-    "version": "3.11",
-    "build": 10,
-    "bytes": 16935323,
-    "sha256": "2f1227595c68490f37a597e367953281f227f91fc8022b076521b21f9cd130be",
-    "zip": "downloads/xiaohei-3.11-windows-2f1227595c68.zip",
-    "checksum": "downloads/xiaohei-3.11-windows-2f1227595c68.zip.sha256",
+    "version": "3.11.1",
+    "build": 11,
+    "bytes": 16935485,
+    "sha256": "b3b40e4a7f971483f1628d901cc823f183064bcfa079468b4ffc30f1fad10e7e",
+    "zip": "downloads/xiaohei-3.11.1-windows-b3b40e4a7f97.zip",
+    "checksum": "downloads/xiaohei-3.11.1-windows-b3b40e4a7f97.zip.sha256",
     "channel": "preview"
   },
   "stickers": {
