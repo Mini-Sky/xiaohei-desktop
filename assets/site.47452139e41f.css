@@ -68,8 +68,8 @@ h1 svg { color: #f3ae35; stroke-width: 6; position: absolute; width: .51em; heig
 h2 { font-size: clamp(30px,2.55vw,40px); font-weight: 800; letter-spacing: .02em; line-height: 1.35 }
 .features h2 { text-align: center; margin-bottom: 34px }
 .paw { color: #e9a339; width: .87em; height: .87em; transform: rotate(15deg); vertical-align: -.03em; margin-left: .29em }
-.tiles { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(18px,2vw,28px) }
-.tile { border-radius: 25px; display: flex; flex-direction: column; background: var(--tint); color: var(--ink) }
+.tiles { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: clamp(18px,2vw,28px) }
+.tile { grid-column: span 2; border-radius: 25px; display: flex; flex-direction: column; background: var(--tint); color: var(--ink) }
 .fun { --tint: #e8f2df; --decor: #91b775 }
 .clock { --tint: #fff1d7; --decor: #e3ab49 }
 .chat { --tint: #e4f1f3; --decor: #81b7b3 }
@@ -97,6 +97,58 @@ h2 { font-size: clamp(30px,2.55vw,40px); font-weight: 800; letter-spacing: .02em
 .copy { padding: 22px 8% 30px }
 .copy h3 { font-size: 22px; letter-spacing: .015em; font-weight: 700; margin-bottom: 9px }
 .copy p,.install p,.versions ul { color: var(--muted); font-size: 15px; line-height: 1.8 }
+.highlight { grid-column: span 3 }
+.highlight .copy { padding-inline: clamp(22px,2.4vw,34px); padding-top: 12px }
+.highlight h3 { display: flex; gap: 12px; align-items: center }
+.new-mark {
+  display: inline-flex; align-items: center; padding: 5px 9px 4px;
+  background: #ffcb56; color: #57300d; border-radius: 8px;
+  font: 900 12px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;
+  letter-spacing: .05em; transform: rotate(-6deg); position: relative;
+  box-shadow: 0 2px 0 #cb842b33;
+}
+.new-mark::before,.new-mark::after {
+  content: ""; position: absolute; top: -5px; width: 12px; height: 11px;
+  border-radius: 3px; background: inherit; z-index: -1;
+}
+.new-mark::before { left: 2px; transform: skewY(29deg) rotate(8deg) }
+.new-mark::after { right: 2px; transform: skewY(-29deg) rotate(-8deg) }
+.chime { --tint: #fff0e5; --sky: #ffdbbc; --decor: #cf7725 }
+.chime[data-hour="18"] { --sky: #ffd1bc; --decor: #bb6060 }
+.chime[data-hour="10"] { --sky: #d1efec; --decor: #5d9789 }
+.room { --tint: #f1eefc; --sky: #dedbfd; --decor: #7967a6 }
+.highlight .scene {
+  overflow: hidden; align-items: center; border-radius: 25px 25px 0 0;
+  background: linear-gradient(to bottom,var(--sky),var(--tint));
+}
+.highlight .scene::before { display: none }
+.highlight .sky { position: absolute; inset: 0; width: 100%; height: 100%; stroke: none; color: var(--decor); z-index: -1 }
+.highlight .change { top: 14px; right: 15px; background: #fffC }
+.chime-picture { width: min(88%,480px); position: relative; top: 5% }
+.chime-picture img { width: 100%; transition: transform .25s }
+.chime[data-hour="18"] .chime-picture { width: min(76%,365px); top: 3% }
+.chime .scene:hover img { transform: translateY(-3px) }
+.room-friends { width: min(89%,432px); display: grid; grid-template-columns: repeat(3,1fr); align-items: end; top: 10%; position: relative }
+.room-friends > span { display: flex; flex-direction: column; align-items: center; gap: 12px }
+.room-friends > span:first-child { transform: rotate(-6deg) }
+.room-friends > span:last-child { transform: rotate(6deg) }
+.room-friends > span:nth-child(2) { margin-bottom: 18px }
+.room-friends img {
+  width: 60%; max-width: 80px; border: 3px solid white; border-radius: 50%; background: white;
+  box-shadow: 0 4px 0 #56457e19; transition: transform .22s;
+}
+.room-friends > span:nth-child(2) img { width: 68%; max-width: 92px }
+.room-friends > span > span {
+  position: relative; white-space: nowrap; background: white; color: #443765; padding: .58em .85em;
+  font-size: clamp(12px,1.1vw,15px); font-weight: 600; line-height: 1.25; border-radius: 14px;
+  box-shadow: 0 3px 0 #56457e0d;
+}
+.room-friends > span > span::after {
+  content: ""; position: absolute; background: inherit; width: 12px; height: 12px;
+  border-radius: 2px; bottom: -5px; left: calc(50% - 6px); transform: rotate(45deg);
+}
+.room .scene:hover img { transform: translateY(-4px) rotate(-4deg) }
+.room .scene:hover span:nth-child(2) img { transform: translateY(-5px) rotate(5deg) }
 #install { background: #f0f5ea }
 .install { display: grid; grid-template-columns: 39fr 61fr; gap: 7%; padding-block: 82px }
 .install-copy p { margin: 15px 0 28px; font-size: 16px }
@@ -161,6 +213,7 @@ footer .face { transform: scale(.83) }
   .brand { font-size: 19px }
   .btn { font-size: 16px; min-height: 50px; padding-inline: 21px }
   .scene { height: 166px }
+  .highlight .scene { height: 180px }
   .scene .art { max-width: 86% }
   .conversation { right: 4%; gap: 6px }
   .conversation span { padding: 8px }
@@ -202,13 +255,18 @@ footer .face { transform: scale(.83) }
   h2 { font-size: 28px }
   .features h2,.versions h2 { margin-bottom: 24px }
   .tiles,.install { grid-template-columns: 1fr; gap: 18px }
-  .tile { width: 100%; max-width: 470px; margin-inline: auto }
+  .tile { grid-column: auto; width: 100%; max-width: 470px; margin-inline: auto }
   .scene { height: 193px }
   .chat .art { height: 66%; left: calc(42% - 130px) }
   .conversation { right: 8%; gap: 11px; font-size: 14px }
   .conversation span { padding: 9px 13px }
   .clock .art { margin-bottom: 20px }
   .copy { padding: 20px 26px 27px }
+  .highlight .copy { padding: 10px 24px 24px }
+  .highlight .scene { height: clamp(168px,49vw,203px) }
+  .highlight .change { top: 12px; right: 12px }
+  .room-friends { width: 92% }
+  .room-friends > span > span { padding-inline: .65em; font-size: clamp(12px,3.3vw,14px) }
   .copy p { font-size: 15px }
   .install { gap: 36px }
   .install-copy p { margin: 10px 0 20px; font-size: 15px }

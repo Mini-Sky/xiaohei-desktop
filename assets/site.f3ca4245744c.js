@@ -120,3 +120,31 @@ chat.addEventListener('click', () => {
   line = (line + 1) % examples.length;
   [me.textContent, him.textContent] = examples[line];
 });
+
+// These are local examples. The page never creates a room or schedules a clock.
+const chime = document.querySelector('.chime');
+const chimeButton = chime.querySelector('.scene');
+const chimeImage = chimeButton.querySelector('img');
+const chimeArt = chimeButton.dataset.poses.split(',');
+const cues = [chimeImage.alt, '18:00，嘿咻从传送门里跳出来', '10:00，嘿咻探头报时'];
+let cue = 0;
+chimeButton.addEventListener('click', () => {
+  cue = (cue + 1) % cues.length;
+  chime.dataset.hour = cues[cue].slice(0,2);
+  chimeImage.src = chimeArt[cue];
+  chimeImage.alt = cues[cue];
+  chimeButton.setAttribute('aria-label', cues[cue] + '，换种报时');
+});
+
+const roomDemo = document.querySelector('.room .scene');
+const replies = [...roomDemo.querySelectorAll('.room-friends > span > span')];
+const exchanges = [
+  replies.map(reply => reply.textContent),
+  ['暗号收到！', '欢迎进小屋', '我也来啦～'],
+  ['到点啦！', '去喝杯水吧', '再眯五分钟']
+];
+let exchange = 0;
+roomDemo.addEventListener('click', () => {
+  exchange = (exchange + 1) % exchanges.length;
+  replies.forEach((reply, i) => { reply.textContent = exchanges[exchange][i]; });
+});

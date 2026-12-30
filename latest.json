@@ -7,7 +7,7 @@
   "zip": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip",
   "checksum": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip.sha256",
   "guide": "downloads/xiaohei-3.12-guide-eb3b537b2b7d.pdf",
-  "indexSha256": "2249378bd3764f02653dcdeeab6532aa8148b807e6f5e8009ec52143a701ec16",
+  "indexSha256": "f1c3294bf0777c6a4a3a9b679fa01804bd8c3cff99aee86a3e23fbf3c6c52942",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
     "在「设置 → 整点报时」选择嘿咻探头、小黑喊你或穿越。每个整点都能单独调整倍数和停留时间，也能复制到多个时刻。小黑在屏幕中央报时，结束后回到原位。",
