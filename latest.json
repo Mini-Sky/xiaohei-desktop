@@ -7,7 +7,7 @@
   "zip": "downloads/xiaohei-3.11.1-mac-e3a8e2826b4e.zip",
   "checksum": "downloads/xiaohei-3.11.1-mac-e3a8e2826b4e.zip.sha256",
   "guide": "downloads/xiaohei-3.11.1-guide-e3a8e2826b4e.pdf",
-  "indexSha256": "9cbdbefdb3997d36900ed6d77b3e332b7497411f791f2a6231fec2ebbe41476d",
+  "indexSha256": "b263ae79de80b717e59907737e82897ee17e7a5b9f9904c296e0839bafa77973",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
     "聊天和回看里的小黑表情会循环播放，发出去和收到的动图都能直接看，无需退出小屋再进来。",
@@ -25,5 +25,14 @@
   "stickers": {
     "revision": 1,
     "items": []
+  },
+  "macFirst": {
+    "version": "3.12",
+    "minOS": "13.0",
+    "zip": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip",
+    "sha256": "eb3b537b2b7df780fddd52c069c186541b5f4eb04700fae6ccd6a70ff47bc8b6",
+    "checksum": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip.sha256",
+    "guide": "downloads/xiaohei-3.12-guide-eb3b537b2b7d.pdf",
+    "bytes": 15678785
   }
 }
