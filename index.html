@@ -7,9 +7,9 @@
   <meta name="theme-color" content="#fffcf5">
   <title>罗小黑桌宠 · Mac 和 Windows 版下载</title>
   <link rel="icon" type="image/webp" href="assets/app.40034e24f7cd.webp">
-  <link rel="stylesheet" href="assets/site.47452139e41f.css">
+  <link rel="stylesheet" href="assets/site.e0d6edef519c.css">
   <link rel="stylesheet" href="assets/public-wishes.1db730525701.css">
-  <script src="assets/site.f3ca4245744c.js" defer></script>
+  <script src="assets/site.e546602cdf71.js" defer></script>
   <script src="assets/public-wishes.be676fae1e53.js" defer></script>
 </head>
 <body id="top">
@@ -144,8 +144,21 @@
             <li><h3>拖到「应用程序」</h3><p>将「罗小黑桌宠」拖进去。更新旧版时，先从菜单栏的嘿咻或旧版爪印图标退出桌宠，再替换应用。</p></li>
             <li><h3>打开小黑，看看右下角</h3><p>双击小黑设番茄钟，右键聊天或进入嘿咻小屋。到「设置 → 整点报时」试播，在「单独设置」里为各个整点选样式、倍数和停留时间。</p></li>
           </ol>
-          <details><summary>首次打开时提示无法验证开发者</summary>
-            <p>当前版本为本地签名，未经 Apple 公证。请先核对下载来源、文件校验值和设备安装规定。确认可信后，按 <a href="https://support.apple.com/zh-cn/102445" target="_blank" rel="noopener">Apple 安装说明</a> 操作。公司管理的设备如受限制，请联系 IT。提示损坏或可能危害电脑时请停止安装。</p>
+          <details id="mac-open"><summary>首次打开提示「无法验证开发者」<span class="command-tag">终端指令</span></summary>
+            <p>Mac 版使用本地签名，未经 Apple 公证。请确认安装包来自本站、<a href="#mac-checksum">SHA-256 校验值</a>一致，且设备允许安装。可先按 <a href="https://support.apple.com/zh-cn/102445" target="_blank" rel="noopener">Apple 安装说明</a>，到「系统设置 → 隐私与安全性」选择「仍要打开」。</p>
+            <p class="install-warning">如果提示「已损坏」或「将损坏你的电脑」，请停止安装。受管理的设备如有限制，请联系 IT。</p>
+            <p>也可以用终端移除小黑的下载隔离标记。先把「罗小黑桌宠」拖到「应用程序」，再复制下方指令，粘贴到「终端」并按回车，随后重新打开小黑。</p>
+            <div class="mac-command">
+              <div class="command-bar">
+                <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9 0h7"/></svg>Mac 终端</span>
+                <button id="copy-mac" type="button" hidden>
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>
+                  <span aria-live="polite">复制指令</span>
+                </button>
+              </div>
+              <code id="mac-command" tabindex="0">xattr -r -d com.apple.quarantine "/Applications/罗小黑桌宠.app"</code>
+            </div>
+            <p id="copy-help" role="status"></p>
           </details>
           <details><summary>找不到小黑，或开启鼠标穿透后点不到他</summary><p>点菜单栏的嘿咻，从设置左下角选「找回小黑」。开启穿透后，按住 Option 再点小黑，也可以在嘿咻菜单里恢复互动。</p></details>
           </div>
@@ -211,7 +224,7 @@
 <details><summary><span>v3.4</span>小黑登陆 Windows</summary><ul><li>Windows 10 / 11 也能接小黑回家了。体验版采用便携 ZIP，解压后双击 Xiaohei.exe。</li><li>新增尾巴时钟、嘿咻排排坐、空间传送门和嘿咻值班。切换样式时保留进度。</li><li>自定义专注和休息时长，记录今天完成的轮数与分钟数。点一下就能暂停或继续。</li><li>专注时小黑会安静下来，结束时用传送动画提醒你。Mac 菜单栏的爪印旁也能看到剩余时间。</li></ul></details>
 <details><summary><span>v3.3.1</span>新的应用图标</summary><ul><li>换上小黑闭眼抬爪的高清图标，在访达和启动台里更好认。</li></ul></details>
 <details><summary><span>v3.3</span>Mac 通用版</summary><ul><li>一份安装包同时支持 Apple 芯片和 Intel 芯片，附一页安装与使用指南。</li></ul></details>
-      <div class="checksum"><span>Mac v3.12 · SHA-256</span><code>eb3b537b2b7df780fddd52c069c186541b5f4eb04700fae6ccd6a70ff47bc8b6</code><a download href="downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip.sha256">下载 Mac 校验文件<svg><use href="#download"/></svg></a></div>
+      <div class="checksum" id="mac-checksum"><span>Mac v3.12 · SHA-256</span><code>eb3b537b2b7df780fddd52c069c186541b5f4eb04700fae6ccd6a70ff47bc8b6</code><a download href="downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip.sha256">下载 Mac 校验文件<svg><use href="#download"/></svg></a></div>
       <div class="checksum"><span>Windows v3.12 · SHA-256</span><code>d51d1ae649b5669352d9dc828d4d2293ad0347f97ca994d8aba7d0f2d377a134</code><a download href="downloads/xiaohei-3.12-windows-d51d1ae649b5.zip.sha256">下载 Windows 校验文件<svg><use href="#download"/></svg></a></div>
     </section>
         <section id="wishes" aria-labelledby="tree-title">

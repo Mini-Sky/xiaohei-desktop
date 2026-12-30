@@ -158,6 +158,18 @@ h2 { font-size: clamp(30px,2.55vw,40px); font-weight: 800; letter-spacing: .02em
 .platforms button[aria-pressed="true"] { background: var(--paper); box-shadow: 0 1px 5px #1849341a }
 .guide-body [data-guide] details:last-of-type { border-bottom: 0 }
 .guide-body li p { overflow-wrap: anywhere }
+.guide-body { min-width: 0 }
+.command-tag { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 2px 9px; border-radius: 99px; background: #dbead3; color: var(--pine); font-size: 12px; white-space: nowrap }
+#mac-open .install-warning { color: #805322; padding-left: 12px; border-left: 3px solid #d4a24f; font-size: 14px }
+.mac-command { margin-top: 14px; padding: 8px 14px 15px; color: #f6fff2; background: #193e33; border-radius: 16px }
+.command-bar,.command-bar>span,#copy-mac:not([hidden]) { display: flex; align-items: center; gap: 7px }
+.command-bar { justify-content: space-between; font-size: 14px; font-weight: 600; color: #c9e4cd; min-height: 40px }
+#copy-mac { font-size: 13px; background: #e1f2d9; color: #174731; padding: 9px 13px; border-radius: 20px; min-width: 100px; justify-content: center }
+#copy-mac:hover { background: white }
+.mac-command :focus-visible { outline-color: #bceab6; outline-offset: 2px }
+#mac-command { display: block; margin-top: 8px; padding-top: 11px; border-top: 1px solid #ffffff30; font: 14px/1.7 ui-monospace,Menlo,monospace; overflow-wrap: anywhere; -webkit-user-select: all; user-select: all }
+#copy-help:empty { display: none }
+#copy-help { color: var(--pine); font-size: 14px }
 .note-example { display: block; margin: 20px auto; max-width: 100%; width: 310px; height: auto; filter: drop-shadow(0 7px 8px #213c2417) }
 .guide { margin-top: 24px; font-weight: 600; color: var(--pine); width: fit-content; gap: 8px; font-size: 15px }
 .guide svg:last-child { width: 15px; height: 15px }

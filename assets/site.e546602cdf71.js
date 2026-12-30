@@ -41,6 +41,40 @@ navDownload.addEventListener('click', () => {
   if (navDownload.hasAttribute('download')) showGuide(windows ? 'win' : 'mac');
 });
 
+const macHelp = document.querySelector('#mac-open');
+function showMacHelp() {
+  if (location.hash !== '#mac-open') return;
+  showGuide('mac');
+  macHelp.open = true;
+  macHelp.scrollIntoView({block: 'start', behavior: 'instant'});
+}
+showMacHelp();
+window.addEventListener('hashchange', showMacHelp);
+
+const copyButton = document.querySelector('#copy-mac');
+const copyLabel = copyButton.querySelector('span');
+const copyHelp = document.querySelector('#copy-help');
+const command = document.querySelector('#mac-command');
+let resetCopy;
+copyButton.hidden = false;
+copyButton.addEventListener('click', async () => {
+  clearTimeout(resetCopy);
+  copyHelp.textContent = '';
+  copyButton.disabled = true;
+  try {
+    await navigator.clipboard.writeText(command.textContent);
+    copyLabel.textContent = '已复制';
+    resetCopy = setTimeout(() => { copyLabel.textContent = '复制指令'; }, 2200);
+  } catch {
+    copyLabel.textContent = '复制指令';
+    copyHelp.textContent = '浏览器未能复制。请按 ⌘ C 复制选中的指令，或长按指令手动复制。';
+    command.focus({preventScroll: true});
+    window.getSelection()?.selectAllChildren(command);
+  } finally {
+    copyButton.disabled = false;
+  }
+});
+
 const nav = document.querySelector('#nav');
 const hamburger = document.querySelector('.hamburger');
 function toggleNav(open) {
