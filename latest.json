@@ -1,26 +1,25 @@
 {
   "id": "local.desktop.pet.companion",
-  "version": "3.12",
+  "version": "3.13",
   "minOS": "13.0",
-  "bytes": 15678785,
-  "sha256": "eb3b537b2b7df780fddd52c069c186541b5f4eb04700fae6ccd6a70ff47bc8b6",
-  "zip": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip",
-  "checksum": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip.sha256",
-  "guide": "downloads/xiaohei-3.12-guide-eb3b537b2b7d.pdf",
-  "indexSha256": "ab7622c5777fb60ba089aa7cfd974e61769d10c8b0e911b6f5222f60ef477a29",
+  "bytes": 31105814,
+  "sha256": "0750a8e2cb09fe5a4b24898c49f7d40fb3f7a23553387afdd0a394574d2152eb",
+  "zip": "downloads/xiaohei-3.13-mac-0750a8e2cb09.zip",
+  "checksum": "downloads/xiaohei-3.13-mac-0750a8e2cb09.zip.sha256",
+  "guide": "downloads/xiaohei-3.13-guide-0750a8e2cb09.pdf",
+  "indexSha256": "462623bae24d288517595f147814f5bd5c08c911633ac5476d38e3e5a46a2551",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
-    "在「设置 → 整点报时」选择嘿咻探头、小黑喊你或穿越。每个整点都能单独调整倍数和停留时间，也能复制到多个时刻。小黑在屏幕中央报时，结束后回到原位。",
-    "双击小黑就能设番茄钟，选常用时长或拖动嘿咻滑杆。聊天改从右键菜单进入。",
-    "在「自动动作」里选待机动作，给每个动作调频率。手动点播和聊天指令不受影响。"
+    "在「自动动作」里，点小黑的图片选择动作，点下方的小条调出现频率。两个平台都能在「整点报时」里把一个时刻的设置复制给其他整点。",
+    "桌宠继续使用原生透明窗口。更新后会沿用原来的便签、聊天记录和偏好设置。Windows 不支持 Flutter 的环境会沿用原生设置界面。"
   ],
   "windows": {
-    "version": "3.12",
-    "build": 12,
-    "bytes": 16950016,
-    "sha256": "d51d1ae649b5669352d9dc828d4d2293ad0347f97ca994d8aba7d0f2d377a134",
-    "zip": "downloads/xiaohei-3.12-windows-d51d1ae649b5.zip",
-    "checksum": "downloads/xiaohei-3.12-windows-d51d1ae649b5.zip.sha256",
+    "version": "3.13",
+    "build": 13,
+    "bytes": 28596340,
+    "sha256": "c6fdde31093fe082efa6feb2acb850a89486f800ba8b9c256079255b4a853d79",
+    "zip": "downloads/xiaohei-3.13-windows-c6fdde31093f.zip",
+    "checksum": "downloads/xiaohei-3.13-windows-c6fdde31093f.zip.sha256",
     "channel": "preview"
   },
   "stickers": {
