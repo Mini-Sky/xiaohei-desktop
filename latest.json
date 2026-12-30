@@ -1,38 +1,30 @@
 {
   "id": "local.desktop.pet.companion",
-  "version": "3.11.1",
+  "version": "3.12",
   "minOS": "13.0",
-  "bytes": 14972960,
-  "sha256": "e3a8e2826b4e7be8ef74f0550e54a8bce9c2cedbdcdcc912b92a341c7465f05f",
-  "zip": "downloads/xiaohei-3.11.1-mac-e3a8e2826b4e.zip",
-  "checksum": "downloads/xiaohei-3.11.1-mac-e3a8e2826b4e.zip.sha256",
-  "guide": "downloads/xiaohei-3.11.1-guide-e3a8e2826b4e.pdf",
-  "indexSha256": "b263ae79de80b717e59907737e82897ee17e7a5b9f9904c296e0839bafa77973",
+  "bytes": 15678785,
+  "sha256": "eb3b537b2b7df780fddd52c069c186541b5f4eb04700fae6ccd6a70ff47bc8b6",
+  "zip": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip",
+  "checksum": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip.sha256",
+  "guide": "downloads/xiaohei-3.12-guide-eb3b537b2b7d.pdf",
+  "indexSha256": "2249378bd3764f02653dcdeeab6532aa8148b807e6f5e8009ec52143a701ec16",
   "publicUrl": "https://xiaohei.skyelab.online/",
   "notes": [
-    "聊天和回看里的小黑表情会循环播放，发出去和收到的动图都能直接看，无需退出小屋再进来。",
-    "使用 3.11 的同伴可在设置中检查更新，保存草稿、退出小屋后点「更新并重启」。以后新增表情仍可自动接收。"
+    "在「设置 → 整点报时」选择嘿咻探头、小黑喊你或穿越。每个整点都能单独调整倍数和停留时间，也能复制到多个时刻。小黑在屏幕中央报时，结束后回到原位。",
+    "双击小黑就能设番茄钟，选常用时长或拖动嘿咻滑杆。聊天改从右键菜单进入。",
+    "在「自动动作」里选待机动作，给每个动作调频率。手动点播和聊天指令不受影响。"
   ],
   "windows": {
-    "version": "3.11.1",
-    "build": 11,
-    "bytes": 16935485,
-    "sha256": "b3b40e4a7f971483f1628d901cc823f183064bcfa079468b4ffc30f1fad10e7e",
-    "zip": "downloads/xiaohei-3.11.1-windows-b3b40e4a7f97.zip",
-    "checksum": "downloads/xiaohei-3.11.1-windows-b3b40e4a7f97.zip.sha256",
+    "version": "3.12",
+    "build": 12,
+    "bytes": 16950016,
+    "sha256": "d51d1ae649b5669352d9dc828d4d2293ad0347f97ca994d8aba7d0f2d377a134",
+    "zip": "downloads/xiaohei-3.12-windows-d51d1ae649b5.zip",
+    "checksum": "downloads/xiaohei-3.12-windows-d51d1ae649b5.zip.sha256",
     "channel": "preview"
   },
   "stickers": {
     "revision": 1,
     "items": []
-  },
-  "macFirst": {
-    "version": "3.12",
-    "minOS": "13.0",
-    "zip": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip",
-    "sha256": "eb3b537b2b7df780fddd52c069c186541b5f4eb04700fae6ccd6a70ff47bc8b6",
-    "checksum": "downloads/xiaohei-3.12-mac-eb3b537b2b7d.zip.sha256",
-    "guide": "downloads/xiaohei-3.12-guide-eb3b537b2b7d.pdf",
-    "bytes": 15678785
   }
 }
